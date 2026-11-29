@@ -10,8 +10,8 @@
     { "caseDefinition": [0,0], "fleche": "droite-puis-bas", "definition": "On dort dessus", "reponse": "MATELAS", "affichage": "MATELAS" },
     { "caseDefinition": [0,2], "fleche": "droite-puis-bas", "definition": "Plancher surélevé", "reponse": "ESTRADE", "affichage": "ESTRADE" },
     { "caseDefinition": [0,4], "fleche": "droite-puis-bas", "definition": "Elle capte la télévision", "reponse": "ANTENNE", "affichage": "ANTENNE" },
-    { "caseDefinition": [0,0], "fleche": "bas-puis-droite", "definition": "« Ma … de vivre »", "reponse": "RAISON", "affichage": "RAISON" },
-    { "caseDefinition": [2,0], "fleche": "bas-puis-droite", "definition": "« Je t'aurais … »", "reponse": "SERREE", "affichage": "SERRÉE" },
-    { "caseDefinition": [4,0], "fleche": "bas-puis-droite", "definition": "« Le … fleurit »", "reponse": "JARDIN", "affichage": "JARDIN" }
+    { "caseDefinition": [0,0], "fleche": "bas-puis-droite", "definition": "Opposé de tort", "reponse": "RAISON", "affichage": "RAISON" },
+    { "caseDefinition": [2,0], "fleche": "bas-puis-droite", "definition": "Pressée, étreinte", "reponse": "SERREE", "affichage": "SERRÉE" },
+    { "caseDefinition": [4,0], "fleche": "bas-puis-droite", "definition": "On y plante des fleurs", "reponse": "JARDIN", "affichage": "JARDIN" }
   ]
 }

@@ -9,13 +9,13 @@
   "mots": [
     { "caseDefinition": [0,0], "fleche": "droite-puis-bas", "definition": "Grande soirée", "reponse": "GALA", "affichage": "GALA" },
     { "caseDefinition": [0,2], "fleche": "droite-puis-bas", "definition": "Le train roule dessus", "reponse": "RAIL", "affichage": "RAIL" },
-    { "caseDefinition": [0,4], "fleche": "droite-puis-bas", "definition": "« Tous ces … »", "reponse": "GENS", "affichage": "GENS" },
+    { "caseDefinition": [0,4], "fleche": "droite-puis-bas", "definition": "Personnes", "reponse": "GENS", "affichage": "GENS" },
     { "caseDefinition": [0,0], "fleche": "bas-puis-droite", "definition": "Siège du salon", "reponse": "CANAPE", "affichage": "CANAPÉ" },
-    { "caseDefinition": [2,0], "fleche": "bas-puis-droite", "definition": "« Autour des … »", "reponse": "TABLES", "affichage": "TABLES" },
+    { "caseDefinition": [2,0], "fleche": "bas-puis-droite", "definition": "Meubles du repas", "reponse": "TABLES", "affichage": "TABLES" },
     { "caseDefinition": [4,0], "fleche": "bas-puis-droite", "definition": "Astre du jour", "reponse": "SOLEIL", "affichage": "SOLEIL" },
     { "caseDefinition": [4,1], "fleche": "bas", "definition": "Enlever", "reponse": "OTER", "affichage": "ÔTER" },
-    { "caseDefinition": [4,3], "fleche": "bas", "definition": "« Le même … »", "reponse": "EMOI", "affichage": "ÉMOI" },
+    { "caseDefinition": [4,3], "fleche": "bas", "definition": "Trouble, agitation", "reponse": "EMOI", "affichage": "ÉMOI" },
     { "caseDefinition": [4,5], "fleche": "bas", "definition": "Parcourir un livre", "reponse": "LIRE", "affichage": "LIRE" },
-    { "caseDefinition": [6,0], "fleche": "bas-puis-droite", "definition": "« Sans un … »", "reponse": "DETOUR", "affichage": "DÉTOUR" }
+    { "caseDefinition": [6,0], "fleche": "bas-puis-droite", "definition": "Chemin plus long", "reponse": "DETOUR", "affichage": "DÉTOUR" }
   ]
 }

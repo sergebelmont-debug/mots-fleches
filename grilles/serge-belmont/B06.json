@@ -8,7 +8,7 @@
   "casesNoires": 9,
   "mots": [
     { "caseDefinition": [0,0], "fleche": "droite-puis-bas", "definition": "Pantalon en toile bleue", "reponse": "JEAN", "affichage": "JEAN" },
-    { "caseDefinition": [0,2], "fleche": "droite-puis-bas", "definition": "« Les Mains de ma … »", "reponse": "MERE", "affichage": "MÈRE" },
+    { "caseDefinition": [0,2], "fleche": "droite-puis-bas", "definition": "Maman", "reponse": "MERE", "affichage": "MÈRE" },
     { "caseDefinition": [0,4], "fleche": "droite-puis-bas", "definition": "Arbres de Porquerolles", "reponse": "PINS", "affichage": "PINS" },
     { "caseDefinition": [0,0], "fleche": "bas-puis-droite", "definition": "Légume à côtes", "reponse": "CELERI", "affichage": "CÉLERI" },
     { "caseDefinition": [2,0], "fleche": "bas-puis-droite", "definition": "Elles passent", "reponse": "ANNEES", "affichage": "ANNÉES" },
@@ -16,6 +16,6 @@
     { "caseDefinition": [4,1], "fleche": "bas", "definition": "Se donner des …", "reponse": "AIRS", "affichage": "AIRS" },
     { "caseDefinition": [4,3], "fleche": "bas", "definition": "Au-dessus de nos têtes", "reponse": "CIEL", "affichage": "CIEL" },
     { "caseDefinition": [4,5], "fleche": "bas", "definition": "Dire que non", "reponse": "NIER", "affichage": "NIER" },
-    { "caseDefinition": [6,0], "fleche": "bas-puis-droite", "definition": "« Écoute ma … »", "reponse": "PRIERE", "affichage": "PRIÈRE" }
+    { "caseDefinition": [6,0], "fleche": "bas-puis-droite", "definition": "Elle s'adresse à Dieu", "reponse": "PRIERE", "affichage": "PRIÈRE" }
   ]
 }

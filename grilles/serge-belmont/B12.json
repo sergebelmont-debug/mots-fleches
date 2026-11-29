@@ -7,15 +7,15 @@
   "hauteur": 9,
   "casesNoires": 9,
   "mots": [
-    { "caseDefinition": [0,0], "fleche": "droite-puis-bas", "definition": "« La … sur nos papiers »", "reponse": "DATE", "affichage": "DATE" },
-    { "caseDefinition": [0,2], "fleche": "droite-puis-bas", "definition": "« L'odeur du … »", "reponse": "CAFE", "affichage": "CAFÉ" },
+    { "caseDefinition": [0,0], "fleche": "droite-puis-bas", "definition": "Jour du calendrier", "reponse": "DATE", "affichage": "DATE" },
+    { "caseDefinition": [0,2], "fleche": "droite-puis-bas", "definition": "Petit noir", "reponse": "CAFE", "affichage": "CAFÉ" },
     { "caseDefinition": [0,4], "fleche": "droite-puis-bas", "definition": "Sans compagnie", "reponse": "SEUL", "affichage": "SEUL" },
     { "caseDefinition": [0,0], "fleche": "bas-puis-droite", "definition": "Défilé", "reponse": "PARADE", "affichage": "PARADE" },
-    { "caseDefinition": [2,0], "fleche": "bas-puis-droite", "definition": "« Ton sourire au … »", "reponse": "REVEIL", "affichage": "RÉVEIL" },
-    { "caseDefinition": [4,0], "fleche": "bas-puis-droite", "definition": "« La … de ton sourire »", "reponse": "BEAUTE", "affichage": "BEAUTÉ" },
+    { "caseDefinition": [2,0], "fleche": "bas-puis-droite", "definition": "Il sonne le matin", "reponse": "REVEIL", "affichage": "RÉVEIL" },
+    { "caseDefinition": [4,0], "fleche": "bas-puis-droite", "definition": "Charme, grâce", "reponse": "BEAUTE", "affichage": "BEAUTÉ" },
     { "caseDefinition": [4,1], "fleche": "bas", "definition": "Paradis terrestre", "reponse": "EDEN", "affichage": "ÉDEN" },
     { "caseDefinition": [4,3], "fleche": "bas", "definition": "Rassembler", "reponse": "UNIR", "affichage": "UNIR" },
     { "caseDefinition": [4,5], "fleche": "bas", "definition": "Arme du chevalier", "reponse": "EPEE", "affichage": "ÉPÉE" },
-    { "caseDefinition": [6,0], "fleche": "bas-puis-droite", "definition": "« Le miroir dit la … »", "reponse": "VERITE", "affichage": "VÉRITÉ" }
+    { "caseDefinition": [6,0], "fleche": "bas-puis-droite", "definition": "Contraire du mensonge", "reponse": "VERITE", "affichage": "VÉRITÉ" }
   ]
 }

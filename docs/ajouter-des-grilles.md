@@ -108,13 +108,12 @@ npm run generer -- --id B07 --titre "Le Bal" --gabarit treillis4 --difficulte in
 Règles propres à cet univers, vérifiées par les tests :
 
 - ne rien inventer : ni titre, ni date, ni fait ; les titres sont écrits exactement ;
-- une définition entre guillemets (« Il a suffi d'un … ») doit compléter un vrai titre ou une vraie citation ;
-- un mot apparaît au plus deux fois dans l'ensemble de ces grilles ;
+- les mots viennent du répertoire, mais les définitions sont de **vraies définitions** de mots fléchés (VESTE : « Elle couvre la chemise »), jamais une phrase à trous tirée des paroles (« Tu avais cette … ») ;
 - au moins un tiers des mots de chaque grille vient de l'univers.
 
 **Une chanson par grille** (grilles 7 à 15) : dans `donnees/univers/serge-belmont.txt`, la 3e colonne indique la chanson (`garde`, `photo`, `bal`, `lettre`, `jetaime`, `amour`, `pardon`, `porquerolles`, `mains`). Avec `--theme <chanson>`, l'outil place d'abord les mots de cette chanson, puis ceux des autres chansons.
 
-**Citations** : une définition entre guillemets doit compléter une ligne de `donnees/univers/citations-serge-belmont.txt`. Les paroles complètes restent sur ton ordinateur (`donnees/univers/paroles-serge-belmont.txt`, ignoré par git) ; quand ce fichier est présent, les tests vérifient que chaque ligne citée y figure mot pour mot.
+**Paroles** : elles servent seulement à choisir les mots. Elles restent sur ton ordinateur (`donnees/univers/paroles-serge-belmont.txt`, ignoré par git) et ne sont jamais citées dans les définitions.
 
 **Pas de répétition** : dans les grilles Serge Belmont, un mot de 3 lettres ou plus n'apparaît qu'une seule fois.
 

@@ -7,15 +7,15 @@
   "hauteur": 9,
   "casesNoires": 9,
   "mots": [
-    { "caseDefinition": [0,0], "fleche": "droite-puis-bas", "definition": "« Comme au premier … »", "reponse": "JOUR", "affichage": "JOUR" },
+    { "caseDefinition": [0,0], "fleche": "droite-puis-bas", "definition": "Vingt-quatre heures", "reponse": "JOUR", "affichage": "JOUR" },
     { "caseDefinition": [0,2], "fleche": "droite-puis-bas", "definition": "Siège du jardin public", "reponse": "BANC", "affichage": "BANC" },
     { "caseDefinition": [0,4], "fleche": "droite-puis-bas", "definition": "Lignes du poème", "reponse": "VERS", "affichage": "VERS" },
     { "caseDefinition": [0,0], "fleche": "bas-puis-droite", "definition": "Fruit rouge du potager", "reponse": "TOMATE", "affichage": "TOMATE" },
-    { "caseDefinition": [2,0], "fleche": "bas-puis-droite", "definition": "« S'il emporte nos … »", "reponse": "TRACES", "affichage": "TRACES" },
+    { "caseDefinition": [2,0], "fleche": "bas-puis-droite", "definition": "Empreintes", "reponse": "TRACES", "affichage": "TRACES" },
     { "caseDefinition": [4,0], "fleche": "bas-puis-droite", "definition": "Complet, intact", "reponse": "ENTIER", "affichage": "ENTIER" },
-    { "caseDefinition": [4,1], "fleche": "bas", "definition": "« Rien que … »", "reponse": "NOUS", "affichage": "NOUS" },
+    { "caseDefinition": [4,1], "fleche": "bas", "definition": "Toi et moi", "reponse": "NOUS", "affichage": "NOUS" },
     { "caseDefinition": [4,3], "fleche": "bas", "definition": "Toute petite île", "reponse": "ILOT", "affichage": "ÎLOT" },
     { "caseDefinition": [4,5], "fleche": "bas", "definition": "Qui existe vraiment", "reponse": "REEL", "affichage": "RÉEL" },
-    { "caseDefinition": [6,0], "fleche": "bas-puis-droite", "definition": "« La dernière … »", "reponse": "AURORE", "affichage": "AURORE" }
+    { "caseDefinition": [6,0], "fleche": "bas-puis-droite", "definition": "Premières lueurs", "reponse": "AURORE", "affichage": "AURORE" }
   ]
 }
