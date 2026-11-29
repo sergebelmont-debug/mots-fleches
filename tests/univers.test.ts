@@ -83,10 +83,10 @@ describe('grilles de l’univers Serge Belmont', () => {
     for (const mot of ['SERGE', 'BELMONT', 'NOSTALGIA']) expect(reponses.has(mot), mot).toBe(true);
   });
 
-  it('aucun mot n’apparaît plus de deux fois dans l’univers', () => {
-    const n = new Map<string, number>();
-    for (const f of fichiers) for (const m of lire(f).mots) n.set(m.reponse, (n.get(m.reponse) ?? 0) + 1);
-    expect([...n].filter(([, k]) => k > 2)).toEqual([]);
+  it('un mot de 3 lettres ou plus n’apparaît qu’une fois dans toutes les grilles de l’univers', () => {
+    const grilles = new Map<string, string[]>();
+    for (const f of fichiers) for (const m of lire(f).mots) grilles.set(m.reponse, [...(grilles.get(m.reponse) ?? []), f]);
+    expect([...grilles].filter(([mot, l]) => mot.length >= 3 && l.length > 1)).toEqual([]);
   });
 });
 

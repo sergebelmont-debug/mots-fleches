@@ -94,8 +94,8 @@ if (univers) {
     process.exit(1);
   }
   for (const e of propres) duMonde.add(e.reponse);
-  // Un mot de l'univers apparaît au plus 2 fois dans ses grilles, sauf s'il est imposé.
-  const permis = propres.filter((e) => imposes.includes(e.reponse) || (usages.get(e.reponse) ?? 0) < 2);
+  // Un mot de l'univers n'apparaît qu'une fois dans ses grilles, sauf s'il est imposé.
+  const permis = propres.filter((e) => imposes.includes(e.reponse) || (usages.get(e.reponse) ?? 0) === 0);
   lexique = [...permis, ...lexique.filter((e) => !duMonde.has(e.reponse))];
 }
 const inconnus = imposes.filter((m) => !lexique.some((e) => e.reponse === m));
