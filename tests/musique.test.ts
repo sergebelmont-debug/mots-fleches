@@ -1,5 +1,5 @@
 import { createCipheriv, randomBytes } from 'node:crypto';
-import { existsSync, readdirSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { dechiffrer } from '../src/musique/chiffre';
 import { Lecteur, type ElementAudio, type Environnement } from '../src/musique/lecteur';
@@ -13,9 +13,19 @@ const parNiveau = IDS.map((id) => MUSIQUES.niveaux[id]);
 
 describe('protection des musiques', () => {
   it('aucun fichier audio en clair n’est publié : seulement des fichiers chiffrés', () => {
-    const fichiers = readdirSync('public/musique');
+    const fichiers = readdirSync('public/musique').filter((f) => f !== 'serge');
     expect(fichiers.filter((f) => !f.endsWith('.bin'))).toEqual([]);
     expect(fichiers.length).toBe(26);
+    // Les 15 chansons de Serge Belmont, dans leur propre dossier, chiffrées elles aussi.
+    const chansons = readdirSync('public/musique/serge');
+    expect(chansons.filter((f) => !f.endsWith('.bin'))).toEqual([]);
+    expect(chansons.length).toBe(15);
+  });
+  it('une chanson chiffrée ne commence pas comme un MP3', () => {
+    for (const f of readdirSync('public/musique/serge')) {
+      const debut = readFileSync(`public/musique/serge/${f}`).subarray(12, 15).toString('latin1');
+      expect(debut, f).not.toBe('ID3');
+    }
   });
   it('un fichier chiffré se déchiffre avec la bonne clé, et pas avec une autre', async () => {
     const cle = randomBytes(32);
@@ -57,10 +67,18 @@ describe('répartition des musiques', () => {
       if (l.length === 2) expect(l[1] - l[0], p).toBeGreaterThanOrEqual(15);
     }
   });
-  it('le menu et les grilles Serge Belmont jouent Nuit Douce ; un niveau joue sa musique', () => {
+  it('le menu joue Nuit Douce ; un niveau joue sa musique ; une grille Serge Belmont joue sa chanson', () => {
     expect(cibleMusique(null)).toEqual({ type: 'menu', piste: 'nuit-douce' });
-    expect(cibleMusique({ id: 'B01', cle: 'B01' })).toEqual({ type: 'menu', piste: 'nuit-douce' });
     expect(cibleMusique({ id: '007', cle: '007' })).toEqual({ type: 'niveau', piste: MUSIQUES.niveaux['007'], cle: '007' });
+    expect(cibleMusique({ id: 'B10', cle: 'B10' })).toEqual({ type: 'niveau', piste: 'serge/la-lettre', cle: 'B10' });
+  });
+  it('chaque grille Serge Belmont a sa propre chanson, dont le fichier chiffré existe', () => {
+    const ids = readdirSync('grilles/serge-belmont').filter((f) => f.endsWith('.json')).map((f) => f.replace('.json', '')).sort();
+    const chansons = ids.map((id) => MUSIQUES.belmont[id]);
+    expect(chansons.every(Boolean)).toBe(true);
+    expect(new Set(chansons).size).toBe(ids.length);
+    for (const p of chansons) expect(existsSync(`public/musique/${p}.bin`), p).toBe(true);
+    expect(Object.keys(MUSIQUES.belmont).sort()).toEqual(ids);
   });
 });
 

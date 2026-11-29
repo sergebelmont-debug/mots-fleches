@@ -75,7 +75,7 @@ export function App() {
 
   // Musique : celle du niveau en jeu, sinon celle du menu (qui continue sans recommencer d'un écran à l'autre).
   const niveauEnJeu =
-    ecran.nom === 'defi' ? { id: idDefi, cle: cleDefi(aujourdhui) } : ecran.nom === 'jeu' && IDS.includes(ecran.id) ? { id: ecran.id, cle: ecran.id } : null;
+    ecran.nom === 'defi' ? { id: idDefi, cle: cleDefi(aujourdhui) } : ecran.nom === 'jeu' && (IDS.includes(ecran.id) || IDS_BELMONT.includes(ecran.id)) ? { id: ecran.id, cle: ecran.id } : null;
   const cible = cibleMusique(niveauEnJeu);
   const musiqueActive = sauvegarde.reglages.musique;
   const volume = sauvegarde.reglages.volume;

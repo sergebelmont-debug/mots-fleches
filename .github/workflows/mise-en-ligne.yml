@@ -40,8 +40,9 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
-      # Avec la musique, le paquet pèse environ 55 Mo : GitHub met un moment à le référencer.
+      # Avec la musique (dont les 15 chansons de Serge Belmont), le paquet pèse environ 100 Mo :
+      # GitHub met un moment à le référencer.
       - name: Attendre que le paquet soit disponible
-        run: sleep 45
+        run: sleep 90
       - id: deploiement
         uses: actions/deploy-pages@v4

@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { expect, test, type Page } from '@playwright/test';
 import { bouton, attendreJeu, surveiller } from './aide';
 
-const MUSIQUES = JSON.parse(readFileSync('donnees/musiques.json', 'utf8')) as { menu: string; niveaux: Record<string, string> };
+const MUSIQUES = JSON.parse(readFileSync('donnees/musiques.json', 'utf8')) as { menu: string; niveaux: Record<string, string>; belmont: Record<string, string> };
 
 /** État des deux lecteurs audio de la page. */
 const etat = (page: Page) =>
@@ -59,6 +59,18 @@ test.describe('musique', () => {
     const retour = await etat(page);
     expect(retour.menu!.temps).toBeGreaterThanOrEqual(apres.temps);
     expect(retour.niveau!.joue).toBe(false);
+    expect(erreurs).toEqual([]);
+  });
+
+  test('une grille Serge Belmont joue sa chanson, déchiffrée en mémoire', async ({ page }) => {
+    const erreurs = surveiller(page);
+    await page.goto('/');
+    await page.locator('.titre-jeu').click();
+    await page.locator('.univers').click();
+    await page.locator('[data-niveau="B01"]').click();
+    await attendreJeu(page);
+    await expect.poll(async () => (await etat(page)).niveau, { timeout: 15000 }).toMatchObject({ piste: MUSIQUES.belmont.B01, adresse: 'blob:', joue: true });
+    expect((await etat(page)).menu!.joue).toBe(false);
     expect(erreurs).toEqual([]);
   });
 

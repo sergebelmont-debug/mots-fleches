@@ -6,7 +6,14 @@ import donnees from '../../donnees/musiques.json';
 import { dechiffrer } from './chiffre';
 import { environnementNavigateur, Lecteur, type Cible } from './lecteur';
 
-export const MUSIQUES = donnees as { menu: string; titres: Record<string, string>; niveaux: Record<string, string> };
+export const MUSIQUES = donnees as {
+  menu: string;
+  titres: Record<string, string>;
+  /** Niveaux du parcours principal (001, 002…). */
+  niveaux: Record<string, string>;
+  /** Grilles Serge Belmont (B01, B02…) : une chanson de Serge Belmont par niveau (public/musique/serge/). */
+  belmont: Record<string, string>;
+};
 
 /** Clé injectée au moment de la construction du site (secret GitHub, ou fichier .env.local en local). */
 const CLE: string | undefined = import.meta.env.VITE_MUSIQUE_CLE;
@@ -44,11 +51,11 @@ export function urlPiste(piste: string): Promise<string> {
 /**
  * Musique d'un écran :
  * - un niveau du parcours (ou le défi du jour, qui reprend la grille d'un niveau) a sa propre musique ;
- * - tout le reste (menus, classement, réglages, statistiques… et pour l'instant les grilles
- *   Serge Belmont) garde la musique du menu, sans la faire recommencer.
+ * - une grille Serge Belmont joue la chanson de Serge Belmont qui lui correspond ;
+ * - tout le reste (menus, classement, réglages, statistiques…) garde la musique du menu, sans la faire recommencer.
  */
 export function cibleMusique(niveau: { id: string; cle: string } | null): Cible {
-  const piste = niveau ? MUSIQUES.niveaux[niveau.id] : undefined;
+  const piste = niveau ? (MUSIQUES.niveaux[niveau.id] ?? MUSIQUES.belmont[niveau.id]) : undefined;
   return niveau && piste ? { type: 'niveau', piste, cle: niveau.cle } : { type: 'menu', piste: MUSIQUES.menu };
 }
 

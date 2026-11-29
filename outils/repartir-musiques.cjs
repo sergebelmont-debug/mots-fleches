@@ -66,8 +66,16 @@ if (!chercher(0)) throw new Error('Aucune répartition ne respecte les règles')
 const niveaux = {};
 const reste = new Map([...parStyle].map(([s, l]) => [s, [...l]]));
 ordre.forEach((s, i) => (niveaux[NIVEAUX[i]] = reste.get(s).shift()));
+// Les chansons des grilles Serge Belmont (clé « belmont », une chanson par niveau) sont choisies à la main : on les garde.
+const fichier = path.join(racine, 'donnees', 'musiques.json');
+const ancien = fs.existsSync(fichier) ? JSON.parse(fs.readFileSync(fichier, 'utf8')) : {};
+const titresBelmont = Object.fromEntries(Object.entries(ancien.titres ?? {}).filter(([p]) => p.startsWith('serge/')));
 fs.writeFileSync(
-  path.join(racine, 'donnees', 'musiques.json'),
-  JSON.stringify({ menu: MENU, titres: Object.fromEntries(pistes.map((p) => [p, titre(p)])), niveaux }, null, 2) + '\n',
+  fichier,
+  JSON.stringify(
+    { menu: MENU, titres: { ...Object.fromEntries(pistes.map((p) => [p, titre(p)])), ...titresBelmont }, niveaux, belmont: ancien.belmont ?? {} },
+    null,
+    2,
+  ) + '\n',
 );
 for (const [n, p] of Object.entries(niveaux)) console.log(`${n}  ${titre(p)}`);

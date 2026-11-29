@@ -26,7 +26,22 @@
     "rue-de-la-pluie-3": "Rue de la Pluie (3)",
     "rue-de-la-pluie-4": "Rue de la Pluie (4)",
     "soir-d-ete": "Soir d'été",
-    "soiree-de-paris": "Soirée de Paris"
+    "soiree-de-paris": "Soirée de Paris",
+    "serge/ecoute-ma-priere": "Écoute ma prière",
+    "serge/l-odeur-des-orangers": "L’Odeur des orangers",
+    "serge/espoir": "Espoir",
+    "serge/lampadaires-assoupis": "Lampadaires assoupis",
+    "serge/le-marionnettiste": "Le Marionnettiste",
+    "serge/le-village-qui-m-attend": "Le Village qui m’attend",
+    "serge/fauteuil-muet": "Fauteuil muet",
+    "serge/une-vie-dans-une-photo": "Une vie dans une photo",
+    "serge/il-a-suffi-d-un-regard": "Il a suffi d’un regard",
+    "serge/la-lettre": "La Lettre",
+    "serge/embrasse-moi-encore": "Embrasse-moi encore",
+    "serge/l-amour-n-a-pas-d-age": "L’Amour n’a pas d’âge",
+    "serge/pardonne-moi": "Pardonne-moi",
+    "serge/porquerolles": "Porquerolles, mon île aux mille étés",
+    "serge/les-mains-de-ma-mere": "Les Mains de ma mère"
   },
   "niveaux": {
     "001": "nostalgie-d-antan",
@@ -59,5 +74,22 @@
     "028": "rue-de-la-pluie-4",
     "029": "april-sur-l-ile-3",
     "030": "nostalgie-d-antan-8"
+  },
+  "belmont": {
+    "B01": "serge/ecoute-ma-priere",
+    "B02": "serge/l-odeur-des-orangers",
+    "B03": "serge/espoir",
+    "B04": "serge/lampadaires-assoupis",
+    "B05": "serge/le-marionnettiste",
+    "B06": "serge/le-village-qui-m-attend",
+    "B07": "serge/fauteuil-muet",
+    "B08": "serge/une-vie-dans-une-photo",
+    "B09": "serge/il-a-suffi-d-un-regard",
+    "B10": "serge/la-lettre",
+    "B11": "serge/embrasse-moi-encore",
+    "B12": "serge/l-amour-n-a-pas-d-age",
+    "B13": "serge/pardonne-moi",
+    "B14": "serge/porquerolles",
+    "B15": "serge/les-mains-de-ma-mere"
   }
 }
