@@ -1,0 +1,21 @@
+{
+  "id": "B08",
+  "titre": "La Vieille Photographie",
+  "theme": "serge-belmont",
+  "difficulte": "intermediaire",
+  "largeur": 6,
+  "hauteur": 10,
+  "casesNoires": 12,
+  "mots": [
+    { "caseDefinition": [0,0], "fleche": "droite-puis-bas", "definition": "« Dans un vieux … »", "reponse": "LIVRE", "affichage": "LIVRE" },
+    { "caseDefinition": [0,2], "fleche": "droite-puis-bas", "definition": "Arrêts des trains", "reponse": "GARES", "affichage": "GARES" },
+    { "caseDefinition": [0,4], "fleche": "droite-puis-bas", "definition": "« Tu avais cette … »", "reponse": "VESTE", "affichage": "VESTE" },
+    { "caseDefinition": [0,0], "fleche": "bas-puis-droite", "definition": "« Regarde encore ton … »", "reponse": "VISAGE", "affichage": "VISAGE" },
+    { "caseDefinition": [2,0], "fleche": "bas-puis-droite", "definition": "« Deviendront d'… »", "reponse": "ARGENT", "affichage": "ARGENT" },
+    { "caseDefinition": [5,0], "fleche": "bas-puis-droite", "definition": "« Les … vieillissent »", "reponse": "CADRES", "affichage": "CADRES" },
+    { "caseDefinition": [5,1], "fleche": "bas", "definition": "Comme le café sans sucre", "reponse": "AMER", "affichage": "AMER" },
+    { "caseDefinition": [5,3], "fleche": "bas", "definition": "S'esclaffer", "reponse": "RIRE", "affichage": "RIRE" },
+    { "caseDefinition": [5,5], "fleche": "bas", "definition": "Lieu remarquable", "reponse": "SITE", "affichage": "SITE" },
+    { "caseDefinition": [7,0], "fleche": "bas-puis-droite", "definition": "« Elle garde en … »", "reponse": "SECRET", "affichage": "SECRET" }
+  ]
+}

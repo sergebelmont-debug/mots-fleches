@@ -75,7 +75,10 @@ for (const f of readdirSync(join(racine, dossier))) {
   }
 }
 const usages = new Map([...dejaPlaces].map(([mot, l]) => [mot, l.length]));
-const autorise = (e: Entree) => motAutorise(e.reponse.length, niveauCourant, dejaPlaces.get(e.reponse) ?? []);
+const autorise = (e: Entree) =>
+  args.univers && e.reponse.length >= 3
+    ? !dejaPlaces.has(e.reponse) // dans un univers : un mot de 3 lettres ou plus une seule fois
+    : motAutorise(e.reponse.length, niveauCourant, dejaPlaces.get(e.reponse) ?? []);
 
 const general = lireLexique();
 const duMonde = new Set<string>();
@@ -174,7 +177,11 @@ const choisis = new Map<Emplacement, Entree>();
 const candidats = (e: Emplacement) =>
   (parLongueur.get(e.cases.length) ?? []).filter((m) => !pris.has(m.reponse) && e.cases.every((k, i) => !lettres[k] || lettres[k] === m.reponse[i]));
 // Ordre de préférence : mots du thème, puis mots les moins utilisés, puis hasard.
-const rang = (m: Entree) => (duMonde.has(m.reponse) || (theme && m.theme === theme) ? 0 : 10) + (usages.get(m.reponse) ?? 0) * 2 + (m.niveau - 1);
+// Ordre de préférence : mots de la chanson (--theme), autres mots de l'univers, puis le reste.
+const duChant = (m: Entree) => !!theme && m.theme === theme;
+/** Palier de priorité : 0 = mot de la chanson (ou du thème), 1 = autre mot de l'univers, 2 = le reste. */
+const palier = (m: Entree) => (duChant(m) ? 0 : duMonde.has(m.reponse) ? 1 : 2);
+const rang = (m: Entree) => (duChant(m) ? 0 : duMonde.has(m.reponse) ? 5 : 10) + (usages.get(m.reponse) ?? 0) * 2 + (m.niveau - 1);
 // Emplacements qui partagent au moins une case (pour juger l'effet d'un mot sur ses voisins).
 const croisements = new Map<Emplacement, Emplacement[]>(
   emplacements.map((e) => [e, emplacements.filter((x) => x !== e && x.cases.some((k) => e.cases.includes(k)))]),
@@ -212,7 +219,7 @@ const remplir = (restants: Emplacement[]): boolean => {
       return { m, marge };
     })
     .filter((n) => n.marge > 0)
-    .sort((a, b) => Math.floor(rang(a.m) / 10) - Math.floor(rang(b.m) / 10) || b.marge - a.marge);
+    .sort((a, b) => palier(a.m) - palier(b.m) || b.marge - a.marge);
   for (const { m } of notes) {
     const avant = meilleur!.cases.map((k) => lettres[k]);
     meilleur!.cases.forEach((k, i) => (lettres[k] = m.reponse[i]));
@@ -272,7 +279,8 @@ let gardeLettres: string[] = [];
 let gardeChoix = new Map<Emplacement, Entree>();
 for (let t = 0; t < tirages; t++) {
   if (!chercher()) continue;
-  const score = [...choisis.values()].filter(estDuTheme).length;
+  // Un mot de la chanson compte double, un autre mot de l'univers compte simple.
+  const score = [...choisis.values()].reduce((n, m) => n + (duChant(m) ? 2 : estDuTheme(m) ? 1 : 0), 0);
   if (score > record) {
     record = score;
     gardeLettres = [...lettres];
@@ -311,5 +319,8 @@ void _mots;
 writeFileSync(fichier, JSON.stringify(tete, null, 2).replace(/\n\}$/, ',\n  "mots": [\n' + lignes.join(',\n') + '\n  ]\n}\n'));
 const duTheme = [...choisis.values()].filter((m) => duMonde.has(m.reponse) || (theme && m.theme === theme)).length;
 const nomTheme = univers || theme;
-console.log(`Grille ${id} « ${titre} » écrite : ${mots.length} mots${nomTheme ? `, dont ${duTheme} sur le thème « ${nomTheme} »` : ''}. À relire avant publication.`);
+const deLaChanson = [...choisis.values()].filter(duChant).length;
+console.log(
+  `Grille ${id} « ${titre} » écrite : ${mots.length} mots${nomTheme ? `, dont ${duTheme} sur le thème « ${nomTheme} »` : ''}${univers && theme ? ` (${deLaChanson} de la chanson)` : ''}. À relire avant publication.`,
+);
 for (const a of rapport.avertissements) console.log(`    à relire — ${a.message}`);

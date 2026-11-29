@@ -1,0 +1,20 @@
+{
+  "id": "B10",
+  "titre": "La Lettre",
+  "theme": "serge-belmont",
+  "difficulte": "intermediaire",
+  "largeur": 6,
+  "hauteur": 9,
+  "casesNoires": 10,
+  "mots": [
+    { "caseDefinition": [0,0], "fleche": "droite-puis-bas", "definition": "Pochette du courrier", "reponse": "ENVELOPPE", "affichage": "ENVELOPPE" },
+    { "caseDefinition": [0,2], "fleche": "droite-puis-bas", "definition": "Groupe de trois", "reponse": "TRIO", "affichage": "TRIO" },
+    { "caseDefinition": [0,4], "fleche": "droite-puis-bas", "definition": "« Doucement les … »", "reponse": "YEUX", "affichage": "YEUX" },
+    { "caseDefinition": [0,0], "fleche": "bas-puis-droite", "definition": "Premier plat", "reponse": "ENTREE", "affichage": "ENTRÉE" },
+    { "caseDefinition": [2,0], "fleche": "bas-puis-droite", "definition": "« Nos … écorchés »", "reponse": "GENOUX", "affichage": "GENOUX" },
+    { "caseDefinition": [4,0], "fleche": "bas-puis-droite", "definition": "Il porte la glace", "reponse": "CORNET", "affichage": "CORNET" },
+    { "caseDefinition": [4,3], "fleche": "bas", "definition": "« Toi vers le … »", "reponse": "NORD", "affichage": "NORD" },
+    { "caseDefinition": [4,5], "fleche": "bas", "definition": "À toi", "reponse": "TIEN", "affichage": "TIEN" },
+    { "caseDefinition": [7,0], "fleche": "droite", "definition": "Légumes écrasés", "reponse": "PUREE", "affichage": "PURÉE" }
+  ]
+}

@@ -9,3 +9,4 @@ musique-source/
 .env.local
 *.mp3
 *.wav
+donnees/univers/paroles-serge-belmont.txt

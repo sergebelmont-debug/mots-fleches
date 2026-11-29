@@ -1,4 +1,4 @@
-import { readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import base from '../grilles/001.json';
@@ -32,13 +32,24 @@ const TITRES = [
   'Porquerolles', 'Les Mains de ma mère', 'Le Bal', 'La Lettre', 'Le Marionnettiste', 'Je t’aime', 'L’Odeur des orangers',
   'Écoute ma prière', 'L’Amour n’a pas d’âge', 'Pardonne-moi', 'Il est encore temps',
 ];
-const CITATIONS = ['Porquerolles, mon île aux mille étés', 'Il a suffi d’un regard', 'Suis-je vraiment en vie ?'];
+// Citations : celles de la fiche, plus les lignes des chansons citées (donnees/univers/citations-serge-belmont.txt).
+const LIGNES_CITEES = readFileSync('donnees/univers/citations-serge-belmont.txt', 'utf8')
+  .split(/\r?\n/)
+  .map((l) => l.trim())
+  .filter((l) => l && !l.startsWith('#'));
+const CITATIONS = ['Porquerolles, mon île aux mille étés', 'Il a suffi d’un regard', 'Suis-je vraiment en vie ?', ...LIGNES_CITEES];
+// Les paroles complètes restent sur l'ordinateur de l'auteur (fichier ignoré par git) : contrôle fait seulement s'il est présent.
+const PAROLES = 'donnees/univers/paroles-serge-belmont.txt';
 const simple = (s: string) => s.toLowerCase().replace(/[’']/g, '’').replace(/\s+/g, ' ').trim();
 
 describe('lexique de l’univers Serge Belmont', () => {
   it('toutes les entrées ont une définition', () => expect(univers.filter((e) => !e.definition).map((e) => e.affichage)).toEqual([]));
   it('orthographe, accents, longueur des définitions, doublons', () => {
     expect(controlerLexique(univers, options.dictionnaire, options.nomsPropres)).toEqual([]);
+  });
+  it.skipIf(!existsSync(PAROLES))('chaque ligne citée figure mot pour mot dans les paroles des chansons', () => {
+    const paroles = readFileSync(PAROLES, 'utf8').split(/\r?\n/).map(simple);
+    for (const l of LIGNES_CITEES) expect(paroles.includes(simple(l)), l).toBe(true);
   });
   it('une définition entre guillemets complète un vrai titre ou une vraie citation', () => {
     const sources = [...TITRES, ...CITATIONS].map(simple);

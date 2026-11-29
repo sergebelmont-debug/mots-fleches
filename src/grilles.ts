@@ -28,4 +28,14 @@ export const POCHETTES: Record<string, string> = {
   B04: 'serge/sous-les-lampadaires.webp',
   B05: 'serge/le-marionnettiste.webp',
   B06: 'serge/le-village.webp',
+  // Grilles 7 à 15 : une chanson par grille.
+  B07: 'serge/garde-une-place-pour-moi.webp',
+  B08: 'serge/la-vieille-photographie.webp',
+  B09: 'serge/le-bal.webp',
+  B10: 'serge/la-lettre.webp',
+  B11: 'serge/je-t-aime.webp',
+  B12: 'serge/l-amour-n-a-pas-d-age.webp',
+  B13: 'serge/pardonne-moi.webp',
+  B14: 'serge/portrait.webp', // pas de pochette pour Porquerolles
+  B15: 'serge/portrait.webp', // pas de pochette pour Les Mains de ma mère
 };

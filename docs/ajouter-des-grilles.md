@@ -112,6 +112,12 @@ Règles propres à cet univers, vérifiées par les tests :
 - un mot apparaît au plus deux fois dans l'ensemble de ces grilles ;
 - au moins un tiers des mots de chaque grille vient de l'univers.
 
+**Une chanson par grille** (grilles 7 à 15) : dans `donnees/univers/serge-belmont.txt`, la 3e colonne indique la chanson (`garde`, `photo`, `bal`, `lettre`, `jetaime`, `amour`, `pardon`, `porquerolles`, `mains`). Avec `--theme <chanson>`, l'outil place d'abord les mots de cette chanson, puis ceux des autres chansons.
+
+**Citations** : une définition entre guillemets doit compléter une ligne de `donnees/univers/citations-serge-belmont.txt`. Les paroles complètes restent sur ton ordinateur (`donnees/univers/paroles-serge-belmont.txt`, ignoré par git) ; quand ce fichier est présent, les tests vérifient que chaque ligne citée y figure mot pour mot.
+
+**Pas de répétition** : dans les grilles Serge Belmont, un mot de 3 lettres ou plus n'apparaît qu'une seule fois.
+
 Pour associer une pochette à une nouvelle grille, ajouter une ligne dans `POCHETTES` (fichier `src/grilles.ts`). Les images sont dans `public/serge/`.
 
 Les gabarits `treillis`, `treillis4`, `treillis5` et `treillis9` sont faits pour ces grilles : les mots s'y croisent moins, ce qui laisse la place aux longs mots imposés. Ils contiennent des cases noires (`X`), que la grille déclare dans son champ `casesNoires`.

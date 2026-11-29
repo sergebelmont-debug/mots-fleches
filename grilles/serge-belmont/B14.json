@@ -1,0 +1,21 @@
+{
+  "id": "B14",
+  "titre": "Porquerolles",
+  "theme": "serge-belmont",
+  "difficulte": "intermediaire",
+  "largeur": 6,
+  "hauteur": 9,
+  "casesNoires": 9,
+  "mots": [
+    { "caseDefinition": [0,0], "fleche": "droite-puis-bas", "definition": "Mise sur un cheval", "reponse": "PARI", "affichage": "PARI" },
+    { "caseDefinition": [0,2], "fleche": "droite-puis-bas", "definition": "Songe", "reponse": "REVE", "affichage": "RÊVE" },
+    { "caseDefinition": [0,4], "fleche": "droite-puis-bas", "definition": "Il rend la justice", "reponse": "JUGE", "affichage": "JUGE" },
+    { "caseDefinition": [0,0], "fleche": "bas-puis-droite", "definition": "« Le premier … »", "reponse": "BATEAU", "affichage": "BATEAU" },
+    { "caseDefinition": [2,0], "fleche": "bas-puis-droite", "definition": "« La ville et la … »", "reponse": "MISERE", "affichage": "MISÈRE" },
+    { "caseDefinition": [4,0], "fleche": "bas-puis-droite", "definition": "« Tes … gardent »", "reponse": "PLAGES", "affichage": "PLAGES" },
+    { "caseDefinition": [4,1], "fleche": "bas", "definition": "Roi des animaux", "reponse": "LION", "affichage": "LION" },
+    { "caseDefinition": [4,3], "fleche": "bas", "definition": "Bénéfice", "reponse": "GAIN", "affichage": "GAIN" },
+    { "caseDefinition": [4,5], "fleche": "bas", "definition": "Destin", "reponse": "SORT", "affichage": "SORT" },
+    { "caseDefinition": [6,0], "fleche": "bas-puis-droite", "definition": "Arbuste à épines", "reponse": "ROSIER", "affichage": "ROSIER" }
+  ]
+}

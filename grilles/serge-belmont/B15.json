@@ -1,0 +1,17 @@
+{
+  "id": "B15",
+  "titre": "Les Mains de ma mère",
+  "theme": "serge-belmont",
+  "difficulte": "intermediaire",
+  "largeur": 6,
+  "hauteur": 7,
+  "casesNoires": 7,
+  "mots": [
+    { "caseDefinition": [0,0], "fleche": "droite-puis-bas", "definition": "« D'être … »", "reponse": "AIMABLE", "affichage": "AIMABLE" },
+    { "caseDefinition": [0,2], "fleche": "droite-puis-bas", "definition": "« Comme seul … »", "reponse": "DIAMANT", "affichage": "DIAMANT" },
+    { "caseDefinition": [0,4], "fleche": "droite-puis-bas", "definition": "« Quitté mes … »", "reponse": "PENSEES", "affichage": "PENSÉES" },
+    { "caseDefinition": [0,0], "fleche": "bas-puis-droite", "definition": "Venue d'un invité", "reponse": "VISITE", "affichage": "VISITE" },
+    { "caseDefinition": [2,0], "fleche": "bas-puis-droite", "definition": "« À sécher mes … »", "reponse": "LARMES", "affichage": "LARMES" },
+    { "caseDefinition": [4,0], "fleche": "bas-puis-droite", "definition": "Végétal", "reponse": "PLANTE", "affichage": "PLANTE" }
+  ]
+}

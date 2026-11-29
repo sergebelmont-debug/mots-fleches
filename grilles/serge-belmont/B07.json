@@ -1,0 +1,20 @@
+{
+  "id": "B07",
+  "titre": "Garde une place pour moi",
+  "theme": "serge-belmont",
+  "difficulte": "intermediaire",
+  "largeur": 6,
+  "hauteur": 9,
+  "casesNoires": 10,
+  "mots": [
+    { "caseDefinition": [0,0], "fleche": "droite-puis-bas", "definition": "« Le parfum et le … »", "reponse": "PRINTEMPS", "affichage": "PRINTEMPS" },
+    { "caseDefinition": [0,2], "fleche": "droite-puis-bas", "definition": "« Je parle aux … »", "reponse": "MURS", "affichage": "MURS" },
+    { "caseDefinition": [0,4], "fleche": "droite-puis-bas", "definition": "« Tu poses ta … »", "reponse": "TETE", "affichage": "TÊTE" },
+    { "caseDefinition": [0,0], "fleche": "bas-puis-droite", "definition": "Compagnie d'acteurs", "reponse": "TROUPE", "affichage": "TROUPE" },
+    { "caseDefinition": [2,0], "fleche": "bas-puis-droite", "definition": "Femelle de l'âne", "reponse": "ANESSE", "affichage": "ÂNESSE" },
+    { "caseDefinition": [4,0], "fleche": "bas-puis-droite", "definition": "Contraire d'avance", "reponse": "RETARD", "affichage": "RETARD" },
+    { "caseDefinition": [4,3], "fleche": "bas", "definition": "Foyer de la cheminée", "reponse": "ATRE", "affichage": "ÂTRE" },
+    { "caseDefinition": [4,5], "fleche": "bas", "definition": "« Si … entend »", "reponse": "DIEU", "affichage": "DIEU" },
+    { "caseDefinition": [7,0], "fleche": "droite", "definition": "« Une … secrète »", "reponse": "PORTE", "affichage": "PORTE" }
+  ]
+}

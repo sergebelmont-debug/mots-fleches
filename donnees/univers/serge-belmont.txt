@@ -6,8 +6,8 @@
 SERGE|1|belmont|Prénom du chanteur|propre
 BELMONT|1|belmont|Nom du chanteur Serge|propre
 NOSTALGIA|1|belmont|EP de Serge Belmont|propre
-ACCORDÉON|1|belmont|Instrument du bal
-VILLAGE|1|belmont|Il l'a vu grandir
+ACCORDÉON|1|bal|« Un vieil … »
+VILLAGE|1|bal|« Ce bal de … »
 BAL|1|belmont|Titre : « Le … »
 LETTRE|1|belmont|Écrite à l'ami parti
 VIEILLE|1|belmont|« La … Photographie »
@@ -17,8 +17,8 @@ ENCORE|1|belmont|« Il est … temps »
 PRIÈRE|1|belmont|« Écoute ma … »
 ODEUR|1|belmont|« L'… des orangers »
 AMOUR|1|belmont|« L'… n'a pas d'âge »
-ÂGE|1|belmont|L'amour n'en a pas
-MAINS|1|belmont|« Les … de ma mère »
+ÂGE|1|amour|L'amour n'en a pas
+MAINS|1|mains|« Les … de ma mère »
 MÈRE|1|belmont|« Les Mains de ma … »
 
 # ---- Citations ----
@@ -30,8 +30,8 @@ ACTEUR|1|belmont|Il est sans réplique
 
 # ---- Vocabulaire des chansons, avec une définition propre à l'univers ----
 FILS|1|belmont|Liens de la marionnette
-MIROIR|1|belmont|Il y parle à l'enfant
-ÎLE|1|belmont|Porquerolles en est une
+MIROIR|1|amour|« Le … dit la vérité »
+ÎLE|1|porquerolles|« Mon … aux mille étés »
 FLAQUES|1|belmont|Les lumières y tremblent
 MICRO|1|belmont|Vintage, devant Serge
 COSTUME|1|belmont|Sombre, tenue de Serge
@@ -41,44 +41,44 @@ PINS|1|belmont|Arbres de Porquerolles
 
 # ---- Vocabulaire des chansons, définitions générales ----
 CLOCHER|1|belmont|Tour de l'église
-CIGALES|1|belmont|Chanteuses de l'été
-LAVANDE|1|belmont|Fleur mauve de Provence
+CIGALES|1|porquerolles|« Les … chantent »
+LAVANDE|1|porquerolles|« Un parfum de … »
 PORTAIL|1|belmont|Grande grille d'entrée
-HORIZON|1|belmont|Ligne entre ciel et mer
-DIAMANT|1|belmont|Pierre la plus dure
-SAISONS|1|belmont|Il y en a quatre
-SOURIRE|1|belmont|Il éclaire le visage
-COURAGE|1|belmont|Bravoure
+HORIZON|1|porquerolles|« Voir l'… »
+DIAMANT|1|garde|« Comme seul … »
+SAISONS|1|garde|« Les … passent »
+SOURIRE|1|photo|Il éclaire le visage
+COURAGE|1|mains|« Je retrouve son … »
 REGRETS|1|belmont|Remords
 VOLETS|1|belmont|Ils ferment les fenêtres
 ROSIER|1|belmont|Arbuste à épines
 ORTIES|1|belmont|Herbes qui piquent
-SECRET|1|belmont|Il ne se répète pas
+SECRET|1|photo|« Elle garde en … »
 REFLET|1|belmont|Image dans la flaque
-AURORE|1|belmont|Lueur d'avant le jour
+AURORE|1|jetaime|« La dernière … »
 DEMAIN|1|belmont|Jour d'après
-DESTIN|1|belmont|Ce qui est écrit
-FIÈVRE|1|belmont|Température du malade
+DESTIN|1|bal|Ce qui est écrit
+FIÈVRE|1|mains|« Quand la … venait »
 POÈMES|1|belmont|Vers réunis
 COLÈRE|1|belmont|Grosse fureur
-PLAGES|1|belmont|Étendues de sable
+PLAGES|1|porquerolles|« Tes … gardent »
 ANNÉES|1|belmont|Elles passent
 RÊVES|1|belmont|Songes de la nuit
 ANGES|1|belmont|Messagers du ciel
 AILES|1|belmont|Elles portent l'oiseau
 DÉCOR|1|belmont|Toile de fond
-VÉLOS|1|belmont|Deux-roues de l'île
+VÉLOS|1|porquerolles|« Les … règnent »
 MÂTS|1|belmont|Ils se dressent au port
 
 # ---- Mots des chansons déjà présents dans le lexique général (définition reprise telle quelle) ----
 SILENCE|1|belmont|
 RIDEAU|1|belmont|
 CHEMIN|1|belmont|
-VOIX|1|belmont|
+VOIX|1|pardon|« Les cris de ma … »
 PÈRE|1|belmont|
 PARFUM|1|belmont|
-MAISON|1|belmont|
-SOLEIL|1|belmont|
+MAISON|1|garde|« La vieille … »
+SOLEIL|1|bal|Astre du jour
 OISEAU|1|belmont|
 CIEL|1|belmont|
 NUIT|1|belmont|
@@ -86,25 +86,108 @@ RUE|1|belmont|
 VENT|1|belmont|
 HIVER|1|belmont|
 PAS|1|belmont|
-CAFÉ|1|belmont|
-ÉCOLE|1|belmont|
+CAFÉ|1|mains|« L'odeur du … »
+ÉCOLE|1|lettre|« Après l'… »
 BANC|1|belmont|
-ROUTE|1|belmont|
+ROUTE|1|amour|Voie pour les voitures
 COLLINE|1|belmont|
-ROBE|1|belmont|
+ROBE|1|bal|« Une … légère »
 DANSE|1|belmont|
 LARME|1|belmont|
 OMBRE|1|belmont|
 PAGE|1|belmont|
 PORT|1|belmont|
 MER|1|belmont|
-BATEAU|1|belmont|
+BATEAU|1|porquerolles|« Le premier … »
 SENTIER|1|belmont|
-JARDIN|1|belmont|
-TIROIR|1|belmont|
+JARDIN|1|garde|« Le … fleurit »
+TIROIR|1|garde|« Dans le … du bas »
 PLUIE|1|belmont|
-VISAGE|1|belmont|
-PAIN|1|belmont|
+VISAGE|1|photo|« Regarde encore ton … »
+PAIN|1|mains|« À partager le … »
 FEU|1|belmont|
-PAIX|1|belmont|
-NOM|1|belmont|
+PAIX|1|amour|« Un peu de … »
+NOM|1|photo|« Avait perdu son … »
+
+# ---- Grilles 7 à 15 : une chanson par grille (colonne 3 = chanson, pour --theme) ----
+FANTÔME|1|garde|« Un … de lumière »
+ÉTOILES|1|garde|« Près des … discrètes »
+MURS|1|garde|« Je parle aux … »
+HEURES|1|garde|« Je compte les … »
+RIVIÈRE|1|garde|« La pluie sur la … »
+PRINTEMPS|1|garde|« Le parfum et le … »
+PORTE|1|garde|« Une … secrète »
+PHOTO|1|photo|« Une … jaunie »
+LIVRE|1|photo|« Dans un vieux … »
+POUSSIÈRE|1|photo|« La … dansait »
+CADRES|1|photo|« Les … vieillissent »
+AUTOMNE|1|photo|Saison des vendanges
+MATIN|1|photo|« Mon dernier … »
+PAROLES|1|photo|« Plus besoin des … »
+CHEVEUX|1|photo|Ils poussent sur la tête
+HASARD|1|bal|« Faire taire le … »
+DANSER|1|bal|Valser ou tanguer
+TABLES|1|bal|« Autour des … »
+ANCIENS|1|bal|« Les … parlaient »
+ÉMOI|1|bal|« Le même … »
+ENFANTS|1|bal|« Les … couraient »
+LUMIÈRE|1|bal|« Tournait dans la … »
+ENVELOPPE|1|lettre|Pochette du courrier
+VESTE|1|lettre|« Tu avais cette … »
+STYLO|1|lettre|« J'ai posé mon … »
+GENOUX|1|lettre|« Nos … écorchés »
+GAMINS|1|lettre|« Comme deux … »
+FEUILLE|1|lettre|« J'ai pris une … »
+PROMESSES|1|lettre|Paroles données
+PENSÉES|1|lettre|« Quitté mes … »
+NORD|1|lettre|« Toi vers le … »
+AMI|1|lettre|« Mon vieil … »
+GARES|1|jetaime|Arrêts des trains
+TRACES|1|jetaime|« S'il emporte nos … »
+MAIN|1|jetaime|« Je tends la … »
+CŒUR|1|jetaime|« Ton … contre le mien »
+FORT|1|jetaime|« Aime-moi plus … »
+JOUR|1|jetaime|« Comme au premier … »
+TOI|1|jetaime|« Je ne veux que … »
+NOUS|1|jetaime|« Rien que … »
+BLESSURES|1|amour|« Tu connaissais les … »
+PAPIERS|1|amour|« La date sur nos … »
+SAISON|1|amour|« Il n'a pas de … »
+ÉCLATS|1|amour|« Tes … de rire »
+RÉVEIL|1|amour|« Ton sourire au … »
+TÊTE|1|amour|« Tu poses ta … »
+SECRETS|1|pardon|« Tant de mots … »
+DIEU|1|pardon|« Si … entend »
+RAISON|1|pardon|« Ma … de vivre »
+INSTANT|1|pardon|« Tout pour un … »
+CRIS|1|pardon|« Les … de ma voix »
+ANCRE|1|porquerolles|« Lèvera l'… »
+MISÈRE|1|porquerolles|« La ville et la … »
+VOISINS|1|porquerolles|« Bonjour entre … »
+ARGENT|1|porquerolles|« Deviendront d'… »
+EAU|1|porquerolles|« L'… transparente »
+TENDRESSE|1|mains|« Cette infinie … »
+LARMES|1|mains|« À sécher mes … »
+AIMABLE|1|mains|« D'être … »
+DOUCEUR|1|mains|Contraire de rudesse
+BONHEUR|1|mains|« Croire encore au … »
+JOURS|1|photo|« Des … heureux »
+PORTES|1|photo|« Le temps ferme les … »
+PURS|1|photo|« Des instants si … »
+YEUX|1|photo|« Doucement les … »
+GENS|1|bal|« Tous ces … »
+SOIR|1|bal|« Un … de juillet »
+RÊVE|1|bal|Songe
+DÉTOUR|1|bal|« Sans un … »
+ÉTÉ|1|bal|« Ce petit bal d'… »
+MOTS|1|pardon|« Dire les … »
+CONFIER|1|pardon|« En qui me … »
+MANQUÉ|1|pardon|« Ce que j'ai … »
+SERRÉE|1|pardon|« Je t'aurais … »
+HABITUDES|1|amour|« Avait ses … »
+DATE|1|amour|« La … sur nos papiers »
+RIRE|1|amour|S'esclaffer
+LIGNE|1|amour|« Chaque … raconte »
+VÉRITÉ|1|amour|« Le miroir dit la … »
+BEAUTÉ|1|amour|« La … de ton sourire »
+CHANSON|1|jetaime|« Dans une … »
