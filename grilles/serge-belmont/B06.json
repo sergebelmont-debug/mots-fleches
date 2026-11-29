@@ -12,8 +12,8 @@
     { "caseDefinition": [0,4], "fleche": "droite-puis-bas", "definition": "Arbres de Porquerolles", "reponse": "PINS", "affichage": "PINS" },
     { "caseDefinition": [0,0], "fleche": "bas-puis-droite", "definition": "Légume à côtes", "reponse": "CELERI", "affichage": "CÉLERI" },
     { "caseDefinition": [2,0], "fleche": "bas-puis-droite", "definition": "Elles passent", "reponse": "ANNEES", "affichage": "ANNÉES" },
-    { "caseDefinition": [4,0], "fleche": "bas-puis-droite", "definition": "Il ne doit pas grandir", "reponse": "GARCON", "affichage": "GARÇON" },
-    { "caseDefinition": [4,1], "fleche": "bas", "definition": "Mélodies", "reponse": "AIRS", "affichage": "AIRS" },
+    { "caseDefinition": [4,0], "fleche": "bas-puis-droite", "definition": "Jeune homme", "reponse": "GARCON", "affichage": "GARÇON" },
+    { "caseDefinition": [4,1], "fleche": "bas", "definition": "Se donner des …", "reponse": "AIRS", "affichage": "AIRS" },
     { "caseDefinition": [4,3], "fleche": "bas", "definition": "Au-dessus de nos têtes", "reponse": "CIEL", "affichage": "CIEL" },
     { "caseDefinition": [4,5], "fleche": "bas", "definition": "Dire que non", "reponse": "NIER", "affichage": "NIER" },
     { "caseDefinition": [6,0], "fleche": "bas-puis-droite", "definition": "« Écoute ma … »", "reponse": "PRIERE", "affichage": "PRIÈRE" }

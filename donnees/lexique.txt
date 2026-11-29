@@ -728,7 +728,7 @@ ZEN|1||D'un calme oriental
 # ---- Supplément : 4 lettres ----
 AGIR|1||Passer à l'action
 AIGU|1|musique|Haut perché, pour un son
-AIRS|1|musique|Mélodies
+AIRS|1||Se donner des …
 AMAS|1||Entassement
 AMIS|1||Copains
 ÂNES|1|nature|Ils portent des bâts

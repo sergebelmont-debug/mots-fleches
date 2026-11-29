@@ -25,7 +25,7 @@ MÈRE|1|belmont|« Les Mains de ma … »
 REGARD|1|belmont|« Il a suffi d'un … »
 ÉTÉS|1|belmont|« Mon île aux mille … »
 VIE|1|belmont|Suis-je vraiment en … ?
-GARÇON|1|belmont|Il ne doit pas grandir
+GARÇON|1|belmont|Jeune homme
 ACTEUR|1|belmont|Il est sans réplique
 
 # ---- Vocabulaire des chansons, avec une définition propre à l'univers ----
