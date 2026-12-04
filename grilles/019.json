@@ -19,7 +19,7 @@
     { "caseDefinition": [3,2], "fleche": "bas", "definition": "J'… (avoir)", "reponse": "AI", "affichage": "AI" },
     { "caseDefinition": [4,0], "fleche": "bas-puis-droite", "definition": "Séparation des déchets", "reponse": "TRI", "affichage": "TRI" },
     { "caseDefinition": [4,1], "fleche": "bas", "definition": "Elle tourne sous l'auto", "reponse": "ROUE", "affichage": "ROUE" },
-    { "caseDefinition": [5,3], "fleche": "droite", "definition": "Mort-…", "reponse": "NE", "affichage": "NÉ" },
+    { "caseDefinition": [5,3], "fleche": "droite", "definition": "Nouveau-…", "reponse": "NE", "affichage": "NÉ" },
     { "caseDefinition": [4,5], "fleche": "bas", "definition": "Arme du chevalier", "reponse": "EPEE", "affichage": "ÉPÉE" },
     { "caseDefinition": [6,2], "fleche": "droite", "definition": "Pointe de terre", "reponse": "CAP", "affichage": "CAP" },
     { "caseDefinition": [5,3], "fleche": "bas", "definition": "Pas cuit", "reponse": "CRU", "affichage": "CRU" },
