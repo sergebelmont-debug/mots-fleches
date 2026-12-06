@@ -19,7 +19,7 @@
     { "caseDefinition": [4,1], "fleche": "bas", "definition": "Poème lyrique", "reponse": "ODE", "affichage": "ODE" },
     { "caseDefinition": [4,2], "fleche": "bas", "definition": "Refus", "reponse": "NON", "affichage": "NON" },
     { "caseDefinition": [4,5], "fleche": "bas", "definition": "Sport à la cible", "reponse": "TIR", "affichage": "TIR" },
-    { "caseDefinition": [6,0], "fleche": "droite", "definition": "Ut moderne", "reponse": "DO", "affichage": "DO" },
+    { "caseDefinition": [6,0], "fleche": "droite", "definition": "Note de musique", "reponse": "DO", "affichage": "DO" },
     { "caseDefinition": [6,3], "fleche": "droite", "definition": "Négation répétée", "reponse": "NI", "affichage": "NI" },
     { "caseDefinition": [6,0], "fleche": "bas-puis-droite", "definition": "Essayer", "reponse": "TENTER", "affichage": "TENTER" }
   ]

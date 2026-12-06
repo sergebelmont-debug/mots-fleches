@@ -10,7 +10,7 @@ AU|1||À le, contracté ; … revoir
 BU|1||Avalé, pour un liquide ; Participe de boire
 CE|1||Démonstratif ; Est-… possible ?
 DÉ|1||Cube à jouer ; Il protège le doigt
-DO|1|musique|Première note ; Ut moderne
+DO|1|musique|Première note ; Note de musique
 DU|1||De le, contracté ; … tac au tac
 EN|1||Dans ; … avant !
 ES|1||Tu … (être) ; Tu … là ?
