@@ -7,8 +7,11 @@ import { texteDuPartage, type Format, type Resultat } from './carte';
 
 export type Issue = 'partage' | 'enregistre' | 'annule';
 
-/** Adresse publique du jeu (celle que Facebook présente avec son aperçu). */
-export const adresseDuJeu = () => location.origin + location.pathname;
+/**
+ * Adresse publique du jeu (celle que Facebook présente avec son aperçu), marquée ?src=partage :
+ * les statistiques comptent ces visiteurs comme venus d'un partage (même valeur que Bubble Nostalgia).
+ */
+export const adresseDuJeu = () => `${location.origin}${location.pathname}?src=partage`;
 
 export const lienFacebook = (adresse: string) => `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(adresse)}`;
 

@@ -54,6 +54,7 @@ test('ordinateur : l’image est enregistrée et Facebook s’ouvre avec l’adr
   const [telechargement, fenetre] = await Promise.all([page.waitForEvent('download'), page.waitForEvent('popup'), bouton(page, 'Publication').click()]);
   expect(telechargement.suggestedFilename()).toBe('mots-fleches-post.jpg');
   expect(fenetre.url()).toContain('https://www.facebook.com/sharer/sharer.php?u=');
+  expect(decodeURIComponent(fenetre.url())).toContain('?src=partage');
   await expect(victoire(page)).toContainText('ajoutez-la à votre publication Facebook');
 
   // Story : l'image est enregistrée (les stories se publient depuis l'application du téléphone).
