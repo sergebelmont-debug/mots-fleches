@@ -1368,3 +1368,35 @@ p {
 .reglage .ligne-volume input[type='range']:disabled {
   opacity: 0.4;
 }
+
+/* ---- Partage Facebook (écran de victoire, classement) ---- */
+.partage-facebook {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+}
+.partage-titre {
+  margin: 2px 0 0;
+  font-size: 13px;
+  opacity: 0.85;
+}
+.bouton-facebook {
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 2px solid #0b3d91;
+  font-weight: 900;
+  font-size: 15px;
+  color: #fff;
+  background: linear-gradient(180deg, #3b82f6, #1877f2 55%, #1360c9);
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.3), 0 3px 0 #0a2f6e, 0 6px 14px rgba(0, 0, 0, 0.4);
+  transition: transform 0.08s, filter 0.12s;
+}
+.bouton-facebook:active {
+  transform: translateY(2px);
+}
+.page-contenu .partage-facebook {
+  margin: 4px 0 10px;
+}

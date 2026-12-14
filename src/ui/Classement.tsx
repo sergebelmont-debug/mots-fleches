@@ -3,6 +3,7 @@ import { chargerClassement, choisirPseudo, ErreurClassement, pseudoDuJoueur, typ
 import { statistiques } from '../en-ligne/statistiques';
 import type { Progression } from '../progression/progression';
 import { formaterDuree } from '../progression/statistiques';
+import { PartageFacebook } from './PartageFacebook';
 
 interface Props {
   progression: Progression;
@@ -133,6 +134,13 @@ export function Classement({ progression, surRetour }: Props) {
               Modifier
             </button>
           </div>
+        )}
+
+        {pseudo && !modifier && etat.moi && (
+          <PartageFacebook
+            resultat={{ type: 'classement', rang: etat.moi.rank, etoiles: Number(etat.moi.stars), grilles: etat.moi.grids, pseudo: etat.moi.pseudo }}
+            titre="Partagez votre classement sur Facebook"
+          />
         )}
 
         <p className="a-venir" aria-live="polite">

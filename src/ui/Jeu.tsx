@@ -19,6 +19,7 @@ import { etoilesPour } from '../progression/progression';
 import { formaterChrono, formaterDuree } from '../progression/statistiques';
 import { Clavier } from './Clavier';
 import { Etoiles } from './Etoiles';
+import { PartageFacebook } from './PartageFacebook';
 import { VueGrille } from './VueGrille';
 
 interface Props {
@@ -127,28 +128,7 @@ export function Jeu(props: Props) {
   const recommencer = () => {
     temps.current = 0;
     setSecondes(0);
-    setPartage('');
     agir(() => creerPartie(grille));
-  };
-
-  // Partage du résultat : menu de partage du téléphone (Facebook, Messenger…), sinon copie du texte.
-  const [partage, setPartage] = useState('');
-  const partager = async () => {
-    const enLigne = !['localhost', '127.0.0.1'].includes(location.hostname);
-    const texte = `J'ai terminé « ${grille.titre} » (${etiquette}) des Mots Fléchés en ${formaterDuree(temps.current)} : ${'★'.repeat(etoiles)}${'☆'.repeat(3 - etoiles)}`;
-    try {
-      if (navigator.share) {
-        await navigator.share(enLigne ? { text: texte, url: location.origin + location.pathname } : { text: texte });
-        setPartage('Résultat partagé.');
-      } else {
-        await navigator.clipboard.writeText(enLigne ? `${texte} ${location.origin + location.pathname}` : texte);
-        setPartage('Résultat copié : collez-le dans Facebook.');
-      }
-    } catch (e) {
-      // Le joueur a fermé le menu de partage : ce n'est pas une erreur.
-      // Sinon, on affiche le texte pour qu'il puisse être copié à la main.
-      setPartage((e as Error).name === 'AbortError' ? '' : `À copier : ${texte}`);
-    }
   };
 
   return (
@@ -232,10 +212,10 @@ export function Jeu(props: Props) {
                 Grille suivante
               </button>
             )}
-            <button className="bouton-or" onClick={partager}>
-              Partager mon résultat
-            </button>
-            {partage && <p className="detail copiable">{partage}</p>}
+            <PartageFacebook
+              resultat={{ type: 'grille', titre: grille.titre, etiquette, secondes, etoiles, indices: partie.indices }}
+              titre="Partagez votre résultat sur Facebook"
+            />
             <div className="rangee-boutons">
               <button className="bouton-sombre" onClick={props.surRetour}>
                 Retour
